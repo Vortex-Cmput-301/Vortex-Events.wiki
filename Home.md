@@ -25,7 +25,7 @@ Our goal is to make an event lottery app.
   * &ensp;[Something](url)  
 
  &ensp;**Part 2:**  
-  * &ensp;[CRC cards](url)  
+  * &ensp;[CRC cards](https://github.com/Vortex-Cmput-301/Vortex-Events/wiki/Part-2:-CRC-Cards)  
   * &ensp;[Product backlog - list of all user stories](url)  
   * &ensp;[UI mockups](url)  
   * &ensp;[Storyboard - Diagram of app layout](url)  
