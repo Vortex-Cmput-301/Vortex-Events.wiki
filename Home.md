@@ -5,9 +5,9 @@ Welcome to the Vortex-Events wiki!
 Our goal is to make an event lottery app.
 
 # Members
-| Member Name | Member CCID |
+| Github Username | Member CCID |
 |---|---|
-| Name | CCID |
+| Salty876 | sabdoula |
 | Name | CCID |
 | Name | CCID |
 | Name | CCID |
