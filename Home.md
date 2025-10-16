@@ -15,8 +15,7 @@ Our goal is to make an event lottery app.
 | Name | CCID |
 
 # Meetings
-[Meeting 1](https://github.com/Vortex-Cmput-301/Vortex-Events/wiki/Meeting-Minutes-2-%E2%80%90-October-15,-2025)
-
+[Meeting 1](https://github.com/Vortex-Cmput-301/Vortex-Events/wiki/Meeting-Minutes-2-%E2%80%90-October-15,-2025)  
 [Meeting 2](url)
 
 # Project Milestones
