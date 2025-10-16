@@ -20,3 +20,11 @@ Our goal is to make an event lottery app.
 [Meeting 2](url)
 
 # Project Milestones
+> * Part 1:
+> > * [Something](url)
+
+> * Part 2:
+> > * [CRC cards](url)
+> > * [Product backlog - list of all user stories](url)
+> > * [UI mockups](url)
+> > * [Storyboard - Diagram of app layout](url)
