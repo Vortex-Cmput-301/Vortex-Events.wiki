@@ -20,6 +20,9 @@
 | QR code scan | US 01.06.01,  | - Background should be the device camera with a square corner outlines to line up the camera with the code <br> - Exit button in a top corner <br> - Successful scan redirects you to the event page unsuccessful one pops up a toast message that says it failed/invalid <br> - The bottom bar from the menu bar should persist (let the person who did the main menu screen copy-paste it in) | 16 |  
 
 
+[suggested color codes](https://coolors.co/3b87f7-ea33f7-122de9)
+
+
 # Suggested workload:
   * **Person 1:** 1, 5, 11, 12
   * **Person 2:** 2, 6, 15
