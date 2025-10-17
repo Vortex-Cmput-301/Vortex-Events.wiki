@@ -10,7 +10,7 @@ Our goal is to make an event lottery app.
 | Salty876 | sabdoula |
 | Vinxcee04 | vsantiag |
 | jiutianxvanyin | kehan4 |
-| Name | CCID |
+| asehmb | asehmbi |
 | Name | CCID |
 | Name | CCID |
 
