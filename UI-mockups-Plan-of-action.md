@@ -24,10 +24,10 @@
 
 
 # Suggested workload:
-  * **Person 1:** 1, 5, 11, 12
-  * **Person 2:** 2, 6, 15
-  * **Person 3:** 3, 7, 10, 16
-  * **Person 4:** 4, 8, 9, 9.5
+  * **Yishan:** 1, 5, 11, 12
+  * **Saleh:** 2, 6, 15
+  * **Ben:** 3, 7, 10, 16
+  * **Kehan:** 4, 8, 9, 9.5
 
 # Suggested Design Principles and Conventions:
   * Each person that finishes a mock-up presents it to the group before pushing it to github
