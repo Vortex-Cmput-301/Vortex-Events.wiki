@@ -8,7 +8,7 @@ Our goal is to make an event lottery app.
 | Github Username | Member CCID |
 |---|---|
 | Salty876 | sabdoula |
-| Name | CCID |
+| Vinxcee04 | vsantiag |
 | Name | CCID |
 | Name | CCID |
 | Name | CCID |
