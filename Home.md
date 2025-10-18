@@ -11,7 +11,7 @@ Our goal is to make an event lottery app.
 | Vinxcee04 | vsantiag |
 | jiutianxvanyin | kehan4 |
 | asehmb | asehmbi |
-| Name | CCID |
+| ben-tnguyen | btnguye1 |
 | Name | CCID |
 
 # Meetings
