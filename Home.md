@@ -12,7 +12,7 @@ Our goal is to make an event lottery app.
 | jiutianxvanyin | kehan4 |
 | asehmb | asehmbi |
 | ben-tnguyen | btnguye1 |
-| Name | CCID |
+| Nonsugar1 | yishan8 |
 
 # Meetings
 [Meeting 1](url)  
