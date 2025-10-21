@@ -26,7 +26,7 @@ Comments: Superficial details about the event in the sign up screen. Confirm and
 Comments: This is the trending event page.
 <br>
 
-# Notification Page
+# Notification Page & Confirm Attendance Page
 <img width="393" height="852" alt="Notification page" src="https://github.com/user-attachments/assets/b8a11488-5f2a-450c-83ef-1fe7a181e949" />
 <img width="393" height="852" alt="Event Oppurtunity" src="https://github.com/user-attachments/assets/3b31bcde-048d-40c1-a214-e03c66ea89e6" />
 <img width="393" height="852" alt="Event Oppurtunity-1" src="https://github.com/user-attachments/assets/fb2c6d13-3545-4ab9-b858-d219f9778071" />
