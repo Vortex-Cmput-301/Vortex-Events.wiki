@@ -46,6 +46,79 @@ Comments:
 Comments: 
 <br>
 
+# Log In Page
+<img width="401" height="860" alt="log in page  US 01 02 01, US 01 07 01-1" src="https://github.com/user-attachments/assets/78a98e65-58ad-4d5b-89d8-0459968fcc59" />
+<img width="401" height="860" alt="log in page  US 01 02 01, US 01 07 01" src="https://github.com/user-attachments/assets/04f4c665-a3df-4195-ae72-6aa731e16e22" />
+
+
+<br> Relevent User Stories: US 01.02.01, US 01.07.01
+
+Comments: 
+<Br>
+
+
+# Search Bar
+<img width="393" height="852" alt="Filter US 01 01 03 US 01 01 04" src="https://github.com/user-attachments/assets/05990cce-3f09-4aa9-badd-1f7f5582b7f0" />
+<img width="393" height="852" alt="Search results US 01 01 03 US 01 01 04-1" src="https://github.com/user-attachments/assets/37820caf-2ab0-421c-a08a-6beb72788eb8" />
+<img width="393" height="852" alt="Search results US 01 01 03 US 01 01 04-2" src="https://github.com/user-attachments/assets/bdedfdde-67aa-43a6-a41a-fdcd89e7cf07" />
+<img width="393" height="852" alt="Search results US 01 01 03 US 01 01 04" src="https://github.com/user-attachments/assets/2ca0cacf-9d6d-4649-8702-717d84f69230" />
+
+<br> Relevent User Stories: US 01.01.03, US 01.01.04
+
+Comments: 
+<Br>
+
+
+
+
+# Event Details
+<img width="574" height="327" alt="Screenshot 2025-10-21 at 4 31 11 PM" src="https://github.com/user-attachments/assets/bd183613-3779-407e-8a1a-c75d0b878ac7" />
+
+<Br> Relecent User Stories: US 01.01.02, US 01.05.04, US 01.05.05, US 01.06.02
+Comments
+
+<Br>
+
+# Profile Page
+<img width="393" height="852" alt="Events page Light mode (1)" src="https://github.com/user-attachments/assets/b6acc1ad-41ed-47af-bad9-3fb8e1db4fa2" />
+
+<Br> 
+
+Comments:
+
+<Br>
+
+
+# Account Settings
+<img width="771" height="594" alt="Screenshot 2025-10-21 at 4 33 51 PM" src="https://github.com/user-attachments/assets/8814faeb-1651-4ffa-b77e-9bbb528f179a" />
+
+<Br> Relevant User Stories: US 01.02.02, US 01.02.04
+
+Comments:
+
+<Br>
+
+# Create Event Screen
+<img width="401" height="1288" alt="Group 1" src="https://github.com/user-attachments/assets/b75540a4-82b9-46e1-a77f-f70ba58207da" />
+<Br> Relevant User Stories: US 02.01.01, US 02.01.04, US 02.02.03, US 02.03.01, US 02.04.01
+
+Comment: 
+<Br>
+
+# Event Details (organizer)
+<img width="998" height="918" alt="Group 1 (1)" src="https://github.com/user-attachments/assets/c2f18513-2858-424d-8385-21bff4beb715" />
+
+<Br> Relevant User Stories: US 02.02.01, US 02.02.02, US 02.05.01 , US 02.05.02, US 02.05.03
+
+Comements:
+
+<Br>
+
+
+
+
+
+
 
 
 
