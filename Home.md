@@ -16,7 +16,8 @@ Our goal is to make an event lottery app.
 
 # Meetings
 [Meeting 1](url)  
-[Meeting 2](https://github.com/Vortex-Cmput-301/Vortex-Events/wiki/Meeting-Minutes-2-%E2%80%90-October-15,-2025)
+[Meeting 2](https://github.com/Vortex-Cmput-301/Vortex-Events/wiki/Meeting-Minutes-2-%E2%80%90-October-15,-2025)  
+[Meeting 3](https://github.com/Vortex-Cmput-301/Vortex-Events/wiki/Meeting-Minutes-3-%E2%80%90-October-22,-2025)
 
 # Project Milestones
    
