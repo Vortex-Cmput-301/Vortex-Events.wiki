@@ -1,0 +1,15 @@
+# Attendance  
+ - [x] Saleh
+ - [x] Vince
+ - [x] Ben
+ - [ ] Ajay
+ - [x] Yishan
+ - [x] Kehan
+
+# Key Takeaways
+- Talk about sprint planning
+-Prioritize user stories over UI quality
+-Sign in page is not required
+-Decide on the best app features for the demo
+-Delegated the remaining user stories to each member
+-Defy all odds
