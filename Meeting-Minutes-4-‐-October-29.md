@@ -1,0 +1,1 @@
+Talked about project 3 and how we can improve.
