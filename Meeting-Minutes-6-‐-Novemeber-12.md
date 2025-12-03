@@ -2,9 +2,16 @@
  - [x] Saleh
  - [x] Vince
  - [x] Ben
- - [x] Ajay
+ - [ ] Ajay
  - [x] Yishan
  - [x] Kehan
 
 
-Talked about completing project 4
+# Key Takeaways
+- Talked about project 4
+- Assigned features to each individual person.
+- Ben - QR CODE
+- Saleh - Notifications
+- Aj - GeoLocation
+- Kehan - Profile
+- Yishan - MainPage
