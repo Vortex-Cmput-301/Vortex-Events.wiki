@@ -5,4 +5,8 @@
  - [x] Ajay
  - [x] Yishan
  - [x] Kehan
-Submitted project 3.
+
+
+# Key Takeaways
+- Submitted project 3
+- Talked about how delgation work 
