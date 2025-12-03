@@ -2,7 +2,7 @@
  - [x] Saleh
  - [x] Vince
  - [x] Ben
- - [ ] Ajay
+ - [x] Ajay
  - [x] Yishan
  - [x] Kehan
 
