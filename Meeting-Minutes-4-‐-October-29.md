@@ -6,5 +6,7 @@
  - [x] Yishan
  - [x] Kehan
 
-
-Talked about project 3 and how we can improve.
+# Key Takeaways
+- Talked about project 3 and how we can improve.
+- Delegated work amongst us
+- 
